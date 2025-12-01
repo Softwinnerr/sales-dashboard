@@ -1,0 +1,6 @@
+# Fichiers générés
+output/*.png
+output/*.json
+
+# Garder le dossier vide
+!output/.gitkeep
