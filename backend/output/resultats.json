@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "total_ventes": 442.0,
+    "nombre_transactions": 81,
+    "moyenne_transaction": 5.45679012345679,
+    "moyenne_mensuelle": 88.4,
+    "meilleur_mois": "2024-03",
+    "meilleur_mois_montant": 98.0,
+    "pire_mois": "2024-04",
+    "pire_mois_montant": 80.0,
+    "meilleur_produit": "Café Latte",
+    "meilleur_produit_montant": 130.0,
+    "croissance_pourcent": 0.0
+  },
+  "graphiques": [
+    "tendance.png",
+    "produits.png",
+    "distribution.png"
+  ],
+  "meta": {
+    "fichier_analyse": "/Users/jeremiekonan/development/sales-dashboard/backend/uploads/1764603912058-cafe_ventes.csv",
+    "date_analyse": "2025-12-01T10:45:12.906886",
+    "nombre_lignes": 81
+  }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "sales-dashboard-frontend",
+    "version": "1.0.0",
+    "description": "Frontend pour le dashboard de ventes",
+    "scripts": {
+        "start": "npx serve ."
+    },
+    "devDependencies": {
+        "serve": "^14.2.0"
+    }
+}
