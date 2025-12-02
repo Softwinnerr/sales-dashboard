@@ -150,7 +150,9 @@ curl -X POST -F "file=@sample_data/exemple_ventes.csv" http://localhost:3000/api
 
 ## Auteur
 
-**Jeremie Konan**  
-Étudiant en informatique — CEGEP  
-Portfolio Data Science & Full Stack
+**Jeremie Konan**
+- GitHub: (https://github.com/Softwinnerr)
+- LinkedIn:(https://linkedin.com/in/jeremie-konan)
+- Email: jeremiesofty24@gmail.com
+
 
