@@ -50,7 +50,7 @@ sales-dashboard/
 ### 1. Cloner le projet
 
 ```bash
-git clone https://github.com/ton-username/sales-dashboard.git
+git clone https://github.com/Softwinnerr/sales-dashboard.git
 cd sales-dashboard
 ```
 
@@ -154,5 +154,6 @@ curl -X POST -F "file=@sample_data/exemple_ventes.csv" http://localhost:3000/api
 - GitHub: (https://github.com/Softwinnerr)
 - LinkedIn:(https://linkedin.com/in/jeremie-konan)
 - Email: jeremiesofty24@gmail.com
+
 
 
