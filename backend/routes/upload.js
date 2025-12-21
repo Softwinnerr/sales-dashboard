@@ -39,7 +39,7 @@ router.post('/upload', upload.single('file'), (req, res) => {
         fs.unlink(csvPath, () => { });
 
         if (error) {
-            console.error(`❌ Erreur: ${error.message}`);
+            console.error(`Erreur: ${error.message}`);
             return res.status(500).json({ error: stderr });
         }
 
