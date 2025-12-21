@@ -159,7 +159,7 @@ def analyser(chemin_csv, output_dir='output'):
     os.makedirs(output_dir, exist_ok=True)
     
     # Charger les données
-    print("📂 Chargement des données...")
+    print("Chargement des données...")
     df = charger_donnees(chemin_csv)
     print(f"   ✓ {len(df)} transactions chargées")
     
