@@ -169,7 +169,7 @@ def analyser(chemin_csv, output_dir='output'):
     print(f"   ✓ Total des ventes: ${stats['total_ventes']:,.0f}")
     
     # Générer les graphiques
-    print("📈 Génération des graphiques...")
+    print("Génération des graphiques...")
     graphiques = []
     graphiques.append(generer_graphique_tendance(df, output_dir))
     graphiques.append(generer_graphique_produits(df, output_dir))
