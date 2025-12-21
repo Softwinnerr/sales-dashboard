@@ -20,6 +20,6 @@ app.listen(PORT, () => {
     console.log('');
     console.log('='.repeat(50));
     console.log('SALES DASHBOARD API');
-    console.log(`✓ Serveur démarré sur http://localhost:${PORT}`);
+    console.log(`Serveur démarré sur http://localhost:${PORT}`);
     console.log('='.repeat(50));
 });
