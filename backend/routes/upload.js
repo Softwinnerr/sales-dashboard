@@ -32,7 +32,7 @@ router.post('/upload', upload.single('file'), (req, res) => {
     const scriptPath = path.join(__dirname, '../../analysis/analyze.py');
     const projectRoot = path.join(__dirname, '../..');
 
-    console.log(`🔄 Lancement de l'analyse...`);
+    console.log(`Lancement de l'analyse...`);
 
     // Lancer Python depuis la racine du projet
     exec(`cd "${projectRoot}" && python3 analysis/analyze.py "${csvPath}"`, (error, stdout, stderr) => {
