@@ -164,7 +164,7 @@ def analyser(chemin_csv, output_dir='output'):
     print(f"   ✓ {len(df)} transactions chargées")
     
     # Calculer les stats
-    print("📊 Calcul des statistiques...")
+    print("Calcul des statistiques...")
     stats = calculer_stats(df)
     print(f"   ✓ Total des ventes: ${stats['total_ventes']:,.0f}")
     
