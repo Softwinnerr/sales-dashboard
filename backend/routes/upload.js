@@ -26,7 +26,7 @@ router.post('/upload', upload.single('file'), (req, res) => {
         return res.status(400).json({ error: 'Aucun fichier reçu' });
     }
 
-    console.log(`📂 Fichier reçu: ${req.file.filename}`);
+    console.log(`Fichier reçu: ${req.file.filename}`);
 
     const csvPath = req.file.path;
     const scriptPath = path.join(__dirname, '../../analysis/analyze.py');
