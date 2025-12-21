@@ -43,7 +43,7 @@ router.post('/upload', upload.single('file'), (req, res) => {
             return res.status(500).json({ error: stderr });
         }
 
-        console.log(`✅ Analyse terminée`);
+        console.log(`Analyse terminée`);
 
         const resultsPath = path.join(__dirname, '../../output/resultats.json');
         const results = JSON.parse(fs.readFileSync(resultsPath, 'utf8'));
